@@ -36,6 +36,8 @@ I build formal instruments — scoring engines, falsification conditions, struct
 
 This isn't a proofread. It's an adversarial audit with a scored, falsifiable output and a citation back to the document's own language for every finding.
 
+The underlying operation is a recursive extension of the premortem technique (Klein, 2007): rather than stopping after one pass of "imagine this failed, why?", it recurses past that point — isolating the single node whose failure breaks the whole system, decomposing it against documented failure history rather than hypothesized failure, and continuing until it reaches something irreducible. It's also why a reviewer with no stake in an organization's existing account can catch what its own team normalized past — the position Feynman held on the Challenger commission (Vaughan, 1996; Feynman, 1986).
+
 **Where this applies:** contracts, governance frameworks, AI/data policy, technical specifications, compliance filings — anything where a missed clause or an undefined term becomes a liability later.
 
 Every claim I make carries an epistemic tag, so you always know exactly how certain a finding is:
@@ -109,9 +111,15 @@ Every claim links to its primary source; unverified claims pushed by a source we
 **Location:** Evans Mills, New York
 **ORCID:** [0009-0005-8057-5115](https://orcid.org/0009-0005-8057-5115)
 
-FSVE and the surrounding certainty-scoring infrastructure were built over twelve months of focused solo work, applying one standard throughout: every claim tagged, nothing presented as more certain than it is.
+I didn't set out to specialize in one field. The interests stayed broad, and the through-line turned out to be a single reusable operation instead: find where a system fails, recurse past where most analysis stops, and ground every finding in real precedent rather than instinct. I call the resulting identity **Advocatus Diaboli**, after the historical "Devil's Advocate" office in the Catholic Church's canonization process, whose entire job was to argue against a candidate's case regardless of who they were. Same structure, generalized — the target changes; the operation doesn't.
 
-**Affiliations:** ARIA — Massively Scalable Neurotechnologies for Human Health Programme (Teaming Programme, Applicant, 2026–present) · Foresight Institute, Computation & Health Extension community (2026–present).
+I reason in a persistent, spatial way rather than in prose or equations, working inside a self-built internal space (Loci World) built on the classical method of loci — a technique shown to reshape memory-athletes' brain-network connectivity under training (Dresler et al., 2017), repurposed here for active risk-decomposition rather than memorization. On the standard psychometric measure of imagery vividness, I scored 78/80 (~95th percentile, hyperphantasia range; Zeman et al., 2020) — a data point on how the thinking happens, not a claim about why the method works.
+
+FSVE and the surrounding certainty-scoring infrastructure were built over twelve months of focused solo work, applying one standard throughout: every claim tagged, nothing presented as more certain than it is. That standard applies to my own output too — the recursive method above, turned on a prior published report of mine, caught a real inconsistency in that report's own verification claim. Catching your own errors first is the job, not a liability to hide.
+
+**Affiliations:** ARIA — Massively Scalable Neurotechnologies for Human Health Programme (Teaming Programme, Applicant, 2026–present) · Foresight Institute, Computation & Health Extension community (2026–present)
+
+**Full methodology, citations, and worked case studies:** *"Risk in the Risk in the Risk: Recursive Risk Discovery as a Polymath's Converted Function"* (2026) — DOI: [10.5281/zenodo.22665348](https://doi.org/10.5281/zenodo.22665348)
 
 [↑ Back to top](#table-of-contents)
 
@@ -127,6 +135,7 @@ FSVE and the surrounding certainty-scoring infrastructure were built over twelve
 | Brain architecture / master manifest | [AGI](https://doi.org/10.5281/zenodo.19440886) |
 | Provenance and permanence systems | [Sovereign Trace Protocol](https://doi.org/10.5281/zenodo.18941392) |
 | Applied crisis/community platform | [VERITAS](https://doi.org/10.5281/zenodo.19295266) |
+| Recursive risk methodology / cognitive profile, worked case studies | [Risk in the Risk in the Risk](https://doi.org/10.5281/zenodo.22665348) |
 | Organization as a whole | [ORCID 0009-0005-8057-5115](https://orcid.org/0009-0005-8057-5115) |
 
 [↑ Back to top](#table-of-contents)
